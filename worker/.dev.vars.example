@@ -1,0 +1,4 @@
+# Copy to worker/.dev.vars for local development.
+# Never commit real values.
+OPENAI_API_KEY=replace_with_your_key
+ATHENA_APP_TOKEN=generate_a_long_random_token
